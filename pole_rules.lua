@@ -86,6 +86,12 @@ pole_rules.poles = {
 
     -- Hypercell substation
     ["snouz_better_substation"] = pole("distribution_substation", { "snouz_better_substation", "distribution" }),
+
+    -- Solarpunk
+    ["solarpunk-lamp-post-pole"] = pole("distribution_small", { "solarpunk", "distribution" }),
+    ["solarpunk-charging-post"] = pole("distribution_small", { "solarpunk", "distribution" }),
+    ["solarpunk-wind-pole"] = pole("transmission_big", { "solarpunk", "transmission" }),
+    ["solarpunk-offshore-substation"] = pole("transmission_huge_eg", { "solarpunk", "water", "transmission", "huge" }),
 }
 
 local class_allows = {

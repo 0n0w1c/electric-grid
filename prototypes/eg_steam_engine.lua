@@ -17,6 +17,7 @@ function create_transformator_steam_engine(variant, tier)
         type                    = "generator",
         name                    = name,
         max_power_output        = rating,
+        minimum_input_temperature = 100,
         maximum_temperature     = 165,
         fluid_usage_per_tick    = 1,
         scale_fluid_usage       = true,
@@ -44,7 +45,6 @@ function create_transformator_steam_engine(variant, tier)
         fluid_box               = {
             filter = "eg-steam-" .. tier,
             hide_connection_info = not constants.EG_DEBUG_TRANSFORMATOR,
-            minimum_temperature = 100,
             production_type = "input",
             volume = constants.EG_FLUID_VOLUME,
             pipe_connections = {
